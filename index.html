@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="كنافي - علامة تجارية فاخرة للكنافة والحلويات الشرقية المبتكرة في خميس مشيط. جرب كنافة الحليب المحموس الآن!">
+    <title>كنافي | KNAFI - الكنافة الفاخرة</title>
+    
+    <!-- Google Fonts: Cairo for Arabic & Outfit for numbers/English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- Screen Loader -->
+    <div id="loader-screen" class="loader-screen">
+        <div class="loader-logo-container">
+            <!-- Inline Brand SVG Logo -->
+            <svg class="loader-logo logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 22,12 C 16,12 12,16 12,22 L 12,88 L 32,88 L 32,12 Z" fill="currentColor" />
+                <path d="M 40,46 L 76,12 L 88,12 L 88,24 L 52,60 Z" fill="currentColor" />
+                <path d="M 40,54 L 88,54 L 88,66 C 88,78 78,88 66,88 L 48,88 Z" fill="currentColor" />
+            </svg>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <div class="header-logo" id="logo-nav">
+                <!-- Inline SVG Logo -->
+                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 22,12 C 16,12 12,16 12,22 L 12,88 L 32,88 L 32,12 Z" fill="currentColor" />
+                    <path d="M 40,46 L 76,12 L 88,12 L 88,24 L 52,60 Z" fill="currentColor" />
+                    <path d="M 40,54 L 88,54 L 88,66 C 88,78 78,88 66,88 L 48,88 Z" fill="currentColor" />
+                </svg>
+                <span class="brand-name">KNAFI<span class="brand-dot">.</span></span>
+            </div>
+            
+            <nav class="desktop-nav">
+                <a href="#home" class="nav-link active" data-target="home" data-i18n="nav_home">الرئيسية</a>
+                <a href="#menu" class="nav-link" data-target="menu" data-i18n="nav_menu">المنيو</a>
+                <a href="#about" class="nav-link" data-target="about" data-i18n="nav_about">قصتنا</a>
+                <a href="#contact" class="nav-link" data-target="contact" data-i18n="nav_contact">الفروع</a>
+            </nav>
+
+            <div class="header-actions">
+                <!-- i18n Language Toggle Button -->
+                <button class="lang-toggle-btn" id="btn-lang-toggle" data-i18n="langName">English</button>
+                
+                <!-- Light/Dark Mode Switcher -->
+                <button class="theme-toggle-btn" id="btn-theme-toggle" aria-label="تغيير المظهر">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+
+                <button class="cart-trigger" id="cart-trigger" aria-label="سلة التسوق">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button class="btn-order-nav" id="btn-quick-order" data-i18n="btn_order">اطلب الآن</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <div class="badge-promo">
+                        <i data-lucide="sparkles"></i>
+                        <span data-i18n="promo_badge">جديدنا: كنافة الحليب المحموس متوفرة الآن!</span>
+                    </div>
+                    <h1 class="hero-title animate-text" data-i18n="hero_title">تذوق الكنافة<br><span class="highlight">بمفهومها العصري</span></h1>
+                    <p class="hero-desc animate-text-delayed" data-i18n="hero_desc">نجمع بين سر الصنعة التقليدية المتقنة، والابتكار الفريد لنقدم لك تجربة حلويات فاخرة لا تُنسى في خميس مشيط.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary btn-lg" id="btn-hero-menu" data-i18n="btn_hero_menu">استكشف المنيو</a>
+                        <a href="#about" class="btn btn-outline btn-lg" data-i18n="btn_hero_about">قصتنا</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label" data-i18n="stat_ghee">سمن طبيعي</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">4.9★</span>
+                            <span class="stat-label" data-i18n="stat_rating">تقييم العملاء</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">+50K</span>
+                            <span class="stat-label" data-i18n="stat_happy">عميل سعيد</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container">
+                    <div class="image-glow"></div>
+                    <img src="assets/hero-kunafa.png" alt="كنافة ذهبية فاخرة" class="hero-img animate-float">
+                </div>
+            </div>
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span data-i18n="scroll_down">اسحب للأسفل</span>
+                <i data-lucide="chevron-down" class="bounce-arrow"></i>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section" id="about">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle" data-i18n="feat_subtitle">لماذا كنافي؟</span>
+                <h2 class="section-title" data-i18n="feat_title">شغفنا بالجودة والتميز</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h3 data-i18n="feat1_title">مكونات فاخرة</h3>
+                    <p data-i18n="feat1_desc">نختار أجود أنواع الجبن العكاوي والنابلسي مع السمن البلدي الطبيعي 100% لتحصل على النكهة الأصيلة.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="flame"></i>
+                    </div>
+                    <h3 data-i18n="feat2_title">تُحضر طازجة</h3>
+                    <p data-i18n="feat2_desc">كل طبق يُخبز فور طلبه لضمان تقديم الكنافة مقرمشة وساخنة مع القطر العطري الفواح.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="truck"></i>
+                    </div>
+                    <h3 data-i18n="feat3_title">توصيل سريع</h3>
+                    <p data-i18n="feat3_desc">نهتم بوصول الكنافة إليك وهي تحتفظ بكامل حرارتها وقرمشتها من خلال أسطول توصيلنا السريع.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle" data-i18n="menu_subtitle">اختر حلاك</span>
+                <h2 class="section-title" data-i18n="menu_title">قائمة الحلويات الفاخرة</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Categories Tabs -->
+            <div class="menu-categories-wrapper">
+                <div class="menu-categories" id="menu-categories">
+                    <button class="category-btn active" data-category="all" data-i18n="cat_all">الكل</button>
+                    <button class="category-btn" data-category="signature" data-i18n="cat_signature">التوقيع (الخاص)</button>
+                    <button class="category-btn" data-category="classic" data-i18n="cat_classic">كنافة كلاسيك</button>
+                    <button class="category-btn" data-category="mini" data-i18n="cat_mini">كنافة ميني</button>
+                    <button class="category-btn" data-category="drinks" data-i18n="cat_drinks">المشروبات</button>
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Dynamically populated from JS -->
+            </div>
+        </section>
+
+        <!-- Branches / Location Info -->
+        <section id="contact" class="contact-section">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle" data-i18n="branches_subtitle">أين تجدنا؟</span>
+                <h2 class="section-title" data-i18n="branches_title">فروعنا وأوقات العمل</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="branch-card">
+                    <div class="branch-info">
+                        <h3 data-i18n="branch_city">فرع خميس مشيط</h3>
+                        <div class="info-item">
+                            <i data-lucide="map-pin"></i>
+                            <span data-i18n="branch_address">طريق الملك خالد، حي ذلالة، خميس مشيط</span>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="clock"></i>
+                            <span data-i18n="branch_hours">يومياً من 1:00 ظهراً حتى 1:00 بعد منتصف الليل</span>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="phone"></i>
+                            <span>+966 50 123 4567</span>
+                        </div>
+                    </div>
+                    <div class="branch-map-container-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3787.34747585066!2d42.7566388!3d18.3314255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15fb5b0022093b2f%3A0x827b74dd749a260d!2zS05BRkkgLSDZg9mG2KfZgdmK4oCt!5e0!3m2!1sar!2ssa!4v1718879600000!5m2!1sar!2ssa" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="branch-iframe-map"
+                            title="KNAFI Google Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>KNAFI<span class="brand-dot">.</span></h2>
+                <p data-i18n="footer_desc">كنافة فاخرة تُصنع بحب لترضي ذائقتكم.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="social-svg-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="social-svg-icon"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Phone"><i data-lucide="phone"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3 data-i18n="footer_links_title">روابط سريعة</h3>
+                <a href="#home" data-i18n="nav_home">الرئيسية</a>
+                <a href="#menu" data-i18n="nav_menu">المنيو</a>
+                <a href="#about" data-i18n="nav_about">قصتنا</a>
+                <a href="#contact" data-i18n="nav_contact">الفروع</a>
+            </div>
+            <div class="footer-newsletter">
+                <h3 data-i18n="footer_newsletter_title">اشترك في عروضنا</h3>
+                <p data-i18n="footer_newsletter_desc">سجل بريدك الإلكتروني ليصلك كل جديد من عروضنا الحصرية.</p>
+                <div class="subscribe-form">
+                    <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الالكتروني" id="newsletter-input">
+                    <button class="btn-sub" aria-label="اشتراك"><i data-lucide="arrow-left" class="newsletter-arrow"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_rights">جميع الحقوق محفوظة &copy; 2026 كنافي. تصميم احترافي فاخر.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Slide-out Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><span data-i18n="cart_title">سلة التسوق</span> (<span id="cart-count">0</span>)</h3>
+            <button class="btn-close-drawer" id="close-cart" aria-label="إغلاق السلة">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        
+        <div class="cart-drawer-body" id="cart-items-container">
+            <!-- Empty Cart State -->
+            <div class="empty-cart-state" id="empty-cart-state">
+                <i data-lucide="shopping-cart"></i>
+                <p data-i18n="cart_empty">سلة التسوق فارغة حالياً</p>
+                <button class="btn btn-primary" id="btn-back-to-menu" data-i18n="btn_start_adding">ابدأ بإضافة حلاك</button>
+            </div>
+            
+            <!-- Cart Items List -->
+            <div class="cart-items-list" id="cart-items-list">
+                <!-- Dynamically populated from JS -->
+            </div>
+        </div>
+        
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="promo-code-container">
+                <input type="text" id="promo-code-input" placeholder="كود الخصم (مثال: KNAFI10)">
+                <button class="btn btn-secondary" id="btn-apply-promo" data-i18n="btn_apply">تطبيق</button>
+            </div>
+            <div class="cart-summary-row">
+                <span data-i18n="subtotal">المجموع الفرعي:</span>
+                <span class="price-val" id="cart-subtotal">0.00 ر.س</span>
+            </div>
+            <div class="cart-summary-row discount-row" id="discount-row" style="display: none;">
+                <span data-i18n="discount">الخصم:</span>
+                <span class="price-val discount-val" id="cart-discount">-0.00 ر.س</span>
+            </div>
+            <div class="cart-summary-row total-row">
+                <span data-i18n="total">المجموع الإجمالي:</span>
+                <span class="price-val" id="cart-total">0.00 ر.س</span>
+            </div>
+            
+            <button class="btn btn-primary btn-block btn-checkout" id="btn-go-to-checkout">
+                <span data-i18n="btn_checkout">الذهاب للدفع وتفاصيل التوصيل</span>
+                <i data-lucide="chevron-left" class="checkout-arrow"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Product Customization Modal -->
+    <div class="modal-overlay" id="product-modal-overlay"></div>
+    <div class="modal-card" id="product-modal">
+        <button class="btn-close-modal" id="close-product-modal" aria-label="إغلاق النافذة"><i data-lucide="x"></i></button>
+        <div class="product-modal-content">
+            <div class="product-modal-image">
+                <img src="" alt="" id="modal-product-img">
+            </div>
+            <div class="product-modal-details">
+                <h3 id="modal-product-title">كنافة</h3>
+                <p class="product-modal-desc" id="modal-product-desc">الوصف</p>
+                <div class="product-modal-price" id="modal-product-price">0.00 ر.س</div>
+                
+                <hr class="modal-divider">
+                
+                <!-- Customization Options -->
+                <div class="custom-option-group">
+                    <h4 data-i18n="modal_size_title">الحجم</h4>
+                    <div class="options-selectors" id="size-options">
+                        <label class="option-label active">
+                            <input type="radio" name="product-size" value="regular" checked>
+                            <span data-i18n="size_regular">وسط (شخصين)</span>
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="product-size" value="large">
+                            <span data-i18n="size_large">عائلي (4-5 أشخاص) <small>(+15 ر.س)</small></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="custom-option-group">
+                    <h4 data-i18n="modal_extras_title">إضافات اختيارية</h4>
+                    <div class="options-selectors" id="extra-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="product-extra" value="extra-syrup">
+                            <span data-i18n="extra_syrup">قطر إضافي (شيرة)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="product-extra" value="extra-pistachio">
+                            <span data-i18n="extra_pistachio">فستق حلبي إضافي <small>(+5 ر.س)</small></span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="product-extra" value="extra-cream">
+                            <span data-i18n="extra_cream">قشطة عربية إضافية <small>(+8 ر.س)</small></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="modal-footer-actions">
+                    <div class="quantity-controller">
+                        <button class="btn-qty-minus" id="modal-qty-minus"><i data-lucide="minus"></i></button>
+                        <span class="qty-display" id="modal-qty-display">1</span>
+                        <button class="btn-qty-plus" id="modal-qty-plus"><i data-lucide="plus"></i></button>
+                    </div>
+                    <button class="btn btn-primary" id="btn-modal-add-to-cart">
+                        <i data-lucide="shopping-cart"></i>
+                        <span data-i18n="btn_add_to_cart">إضافة للسلة</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal-overlay"></div>
+    <div class="modal-card checkout-modal" id="checkout-modal">
+        <button class="btn-close-modal" id="close-checkout-modal" aria-label="إغلاق"><i data-lucide="x"></i></button>
+        <div class="checkout-modal-header">
+            <h2 data-i18n="checkout_title">إكمال الطلب والدفع</h2>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="checkout-modal-body">
+            <form class="checkout-form" id="checkout-form">
+                <div class="form-section">
+                    <h3><i data-lucide="user"></i> <span data-i18n="section_contact">بيانات الاتصال</span></h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="customer-name" data-i18n="label_name">الاسم الكريم *</label>
+                            <input type="text" id="customer-name" required placeholder="مثال: محمد الودعاني">
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-phone" data-i18n="label_phone">رقم الجوال *</label>
+                            <input type="tel" id="customer-phone" required placeholder="05xxxxxxxx" pattern="05[0-9]{8}">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3><i data-lucide="map-pin"></i> <span data-i18n="section_delivery">طريقة الاستلام والتوصيل</span></h3>
+                    <div class="delivery-tabs">
+                        <label class="delivery-tab-label active" id="tab-delivery">
+                            <input type="radio" name="delivery-method" value="delivery" checked>
+                            <i data-lucide="truck"></i>
+                            <span data-i18n="tab_delivery">توصيل للموقع</span>
+                        </label>
+                        <label class="delivery-tab-label" id="tab-pickup">
+                            <input type="radio" name="delivery-method" value="pickup">
+                            <i data-lucide="store"></i>
+                            <span data-i18n="tab_pickup">استلام من الفرع</span>
+                        </label>
+                    </div>
+
+                    <!-- Delivery Address Section -->
+                    <div class="address-section-wrapper" id="address-section-wrapper">
+                        <div class="form-group">
+                            <label for="customer-address" data-i18n="label_address">عنوان التوصيل بالتفصيل *</label>
+                            <input type="text" id="customer-address" required placeholder="اسم الحي، الشارع، رقم المنزل">
+                        </div>
+                        
+                        <!-- Mock Map Selector -->
+                        <div class="mock-map-container">
+                            <div class="map-pointer animate-bounce-short">
+                                <i data-lucide="map-pin" class="pointer-icon"></i>
+                            </div>
+                            <span class="map-hint" data-i18n="map_hint">حدد موقع التوصيل بدقة على الخارطة (محاكاة)</span>
+                            <div class="map-coordinates" id="map-coords">Lat: 18.3314 | Lng: 42.7592</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3><i data-lucide="credit-card"></i> <span data-i18n="section_payment">طريقة الدفع</span></h3>
+                    <div class="payment-options">
+                        <label class="payment-option-card active">
+                            <input type="radio" name="payment-method" value="cod" checked>
+                            <i data-lucide="banknote"></i>
+                            <span data-i18n="pay_cod">الدفع عند الاستلام (كاش/شبكة)</span>
+                        </label>
+                        <label class="payment-option-card">
+                            <input type="radio" name="payment-method" value="online">
+                            <i data-lucide="credit-card"></i>
+                            <span data-i18n="pay_online">مدى / البطاقة الائتمانية (محاكاة)</span>
+                        </label>
+                    </div>
+                </div>
+            </form>
+
+            <div class="checkout-order-summary">
+                <h3 data-i18n="order_summary">ملخص الطلب</h3>
+                <div class="summary-items-list" id="checkout-summary-items">
+                    <!-- Dynamically populated from JS -->
+                </div>
+                <hr class="summary-divider">
+                <div class="summary-totals">
+                    <div class="summary-row">
+                        <span data-i18n="subtotal">المجموع الفرعي:</span>
+                        <span id="checkout-subtotal">0.00 ر.س</span>
+                    </div>
+                    <div class="summary-row" id="checkout-delivery-row">
+                        <span data-i18n="delivery_fees">رسوم التوصيل:</span>
+                        <span class="delivery-cost" id="checkout-delivery-cost">15.00 ر.س</span>
+                    </div>
+                    <div class="summary-row" id="checkout-discount-row" style="display: none;">
+                        <span data-i18n="discount">الخصم:</span>
+                        <span class="discount-val" id="checkout-discount-val">-0.00 ر.س</span>
+                    </div>
+                    <div class="summary-row final-total">
+                        <span data-i18n="total">الإجمالي الكلي:</span>
+                        <span id="checkout-total">0.00 ر.س</span>
+                    </div>
+                </div>
+                
+                <button type="submit" form="checkout-form" class="btn btn-primary btn-block btn-lg" id="btn-submit-order">
+                    <i data-lucide="check-circle-2"></i>
+                    <span data-i18n="btn_submit_order">تأكيد وإرسال الطلب</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Order Tracking Modal -->
+    <div class="modal-overlay" id="tracking-modal-overlay"></div>
+    <div class="modal-card tracking-modal" id="tracking-modal">
+        <button class="btn-close-modal" id="close-tracking-modal" aria-label="إغلاق"><i data-lucide="x"></i></button>
+        <div class="tracking-header">
+            <span class="tracking-badge status-badge-preparing" id="order-status-badge" data-i18n="status_preparing">جاري تحضير طلبك</span>
+            <h2 data-i18n="tracking_title">تتبع حالة الطلب</h2>
+            <p class="order-id"><span data-i18n="order_id">رقم الطلب:</span> <span id="tracking-order-id">#KNF-78923</span></p>
+        </div>
+        
+        <div class="tracking-body">
+            <!-- Timeline Tracker -->
+            <div class="tracking-timeline">
+                <div class="timeline-step completed" data-step="1">
+                    <div class="step-icon"><i data-lucide="file-text"></i></div>
+                    <div class="step-details">
+                        <h4 data-i18n="step1_title">تم استلام الطلب</h4>
+                        <p class="step-time" id="time-step-1">1:15 PM</p>
+                    </div>
+                </div>
+                <div class="timeline-step active" data-step="2">
+                    <div class="step-icon"><i data-lucide="flame"></i></div>
+                    <div class="step-details">
+                        <h4 data-i18n="step2_title">جاري الخبز والتحضير</h4>
+                        <p data-i18n="step2_desc">كنافتك في الفرن الآن لتصلك مقرمشة</p>
+                        <p class="step-time" id="time-step-2">Preparing...</p>
+                    </div>
+                </div>
+                <div class="timeline-step" data-step="3">
+                    <div class="step-icon"><i data-lucide="truck"></i></div>
+                    <div class="step-details">
+                        <h4 data-i18n="step3_title">خارجة مع المندوب للتوصيل</h4>
+                        <p data-i18n="step3_desc">خرج السائق متوجهاً إلى موقعك</p>
+                        <p class="step-time" id="time-step-3">Waiting...</p>
+                    </div>
+                </div>
+                <div class="timeline-step" data-step="4">
+                    <div class="step-icon"><i data-lucide="check-check"></i></div>
+                    <div class="step-details">
+                        <h4 data-i18n="step4_title">تم التسليم بالهناء والعافية</h4>
+                        <p data-i18n="step4_desc">نتمنى لك تجربة حلويات رائعة!</p>
+                        <p class="step-time" id="time-step-4">Waiting...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simulated Map for Delivery Tracking -->
+            <div class="tracking-map-container" id="tracking-map-container">
+                <div class="tracking-map-overlay">
+                    <div class="tracking-avatar-driver animate-pulse-driver">
+                        <i data-lucide="bike" class="driver-icon"></i>
+                    </div>
+                    <div class="tracking-avatar-dest">
+                        <i data-lucide="home" class="dest-icon"></i>
+                    </div>
+                    <svg class="tracking-path-svg" width="100%" height="100%">
+                        <path d="M 50,150 Q 150,80 250,100 T 350,50" fill="none" stroke="var(--accent-gold)" stroke-width="4" stroke-dasharray="8 6"></path>
+                    </svg>
+                </div>
+                <div class="driver-info-panel">
+                    <div class="driver-avatar"><i data-lucide="user"></i></div>
+                    <div class="driver-text">
+                        <h5 data-i18n="driver_name">الكابتن: خالد القحطاني</h5>
+                        <p><i data-lucide="star"></i> <span data-i18n="driver_rating">4.8 (أسرع مندوب توصيل)</span></p>
+                    </div>
+                    <a href="tel:+966500000000" class="btn-call-driver"><i data-lucide="phone"></i> <span data-i18n="btn_call">اتصل به</span></a>
+                </div>
+            </div>
+            
+            <button class="btn btn-secondary btn-block" id="btn-close-tracking" data-i18n="btn_close">إغلاق نافذة التتبع</button>
+        </div>
+    </div>
+
+    <!-- Mobile Sticky Bottom Navigation -->
+    <nav class="mobile-bottom-nav">
+        <a href="#home" class="mobile-nav-link active" data-target="home">
+            <i data-lucide="home"></i>
+            <span data-i18n="nav_home">الرئيسية</span>
+        </a>
+        <a href="#menu" class="mobile-nav-link" data-target="menu">
+            <i data-lucide="utensils-crosslines"></i>
+            <span data-i18n="nav_menu">المنيو</span>
+        </a>
+        <a href="#cart" class="mobile-nav-link" id="mobile-cart-trigger">
+            <div class="mobile-cart-icon-wrapper">
+                <i data-lucide="shopping-bag"></i>
+                <span class="cart-badge-mobile" id="cart-badge-mobile">0</span>
+            </div>
+            <span data-i18n="mobile_cart_tab">السلة</span>
+        </a>
+        <a href="#tracking" class="mobile-nav-link" id="mobile-tracking-trigger" style="display: none;">
+            <i data-lucide="map-pin"></i>
+            <span data-i18n="mobile_active_order">طلبك النشط</span>
+        </a>
+    </nav>
+
+
+
+    <!-- JS Scripts -->
+    <script src="js/i18n.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
